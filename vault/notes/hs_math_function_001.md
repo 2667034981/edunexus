@@ -3,10 +3,11 @@ id: hs_math_function_001
 title: 函数的概念与性质（高中数学必修一）
 type: note
 domain: math
-tags: [高中数学, 函数, 单调性, 奇偶性]
+tags: [高中数学, 函数, 单调性, 奇偶性, 高一]
 links: [hs_math_trig_001, hs_math_derivative_001, hs_math_sequence_001]
 source_refs: [source_hs_math_outline#chunk_1]
 difficulty: 2
+grade: 高一
 updated_at: 2026-11-17
 owner: demo_student
 ---

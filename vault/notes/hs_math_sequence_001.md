@@ -3,10 +3,11 @@ id: hs_math_sequence_001
 title: 数列与求和方法
 type: note
 domain: math
-tags: [高中数学, 数列, 等差, 等比, 求和]
+tags: [高中数学, 数列, 等差, 等比, 求和, 高二]
 links: [hs_math_function_001, hs_math_derivative_001]
 source_refs: [source_hs_math_outline#chunk_4]
 difficulty: 3
+grade: 高二
 updated_at: 2026-11-17
 owner: demo_student
 ---

@@ -3,10 +3,11 @@ id: hs_math_derivative_001
 title: 导数及其应用（选择性必修二）
 type: note
 domain: math
-tags: [高中数学, 导数, 单调性, 极值, 切线]
+tags: [高中数学, 导数, 单调性, 极值, 切线, 高三]
 links: [hs_math_function_001, hs_math_sequence_001]
 source_refs: [source_hs_math_outline#chunk_3]
 difficulty: 3
+grade: 高三
 updated_at: 2026-11-17
 owner: demo_student
 ---

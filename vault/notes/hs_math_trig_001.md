@@ -3,10 +3,11 @@ id: hs_math_trig_001
 title: 三角函数与解三角形
 type: note
 domain: math
-tags: [高中数学, 三角函数, 正弦定理, 余弦定理]
+tags: [高中数学, 三角函数, 正弦定理, 余弦定理, 高一]
 links: [hs_math_function_001, hs_math_solid_001]
 source_refs: [source_hs_math_outline#chunk_2]
 difficulty: 3
+grade: 高一
 updated_at: 2026-11-17
 owner: demo_student
 ---

@@ -3,10 +3,11 @@ id: hs_math_probability_001
 title: 概率与统计
 type: note
 domain: math
-tags: [高中数学, 概率, 分布列, 期望, 统计]
+tags: [高中数学, 概率, 分布列, 期望, 统计, 高二]
 links: []
 source_refs: [source_hs_math_outline#chunk_6]
 difficulty: 2
+grade: 高二
 updated_at: 2026-11-17
 owner: demo_student
 ---

@@ -3,10 +3,11 @@ id: hs_phy_em_001
 title: 电磁感应与楞次定律
 type: note
 domain: physics
-tags: [高中物理, 电磁感应, 楞次定律, 法拉第]
+tags: [高中物理, 电磁感应, 楞次定律, 法拉第, 高二]
 links: [hs_phy_energy_001]
 source_refs: [source_hs_phy_outline#chunk_3]
 difficulty: 4
+grade: 高二
 updated_at: 2026-11-17
 owner: demo_student
 ---

@@ -3,10 +3,11 @@ id: hs_eng_grammar_001
 title: 高中英语语法填空高频考点
 type: note
 domain: english
-tags: [高中英语, 语法填空, 非谓语, 从句]
+tags: [高中英语, 语法填空, 非谓语, 从句, 高三]
 links: []
 source_refs: [source_hs_eng_outline#chunk_1]
 difficulty: 2
+grade: 高三
 updated_at: 2026-11-17
 owner: demo_student
 ---

@@ -3,10 +3,11 @@ id: hs_chem_equilibrium_001
 title: 化学反应速率与化学平衡
 type: note
 domain: chemistry
-tags: [高中化学, 反应速率, 化学平衡, 勒夏特列]
+tags: [高中化学, 反应速率, 化学平衡, 勒夏特列, 高二]
 links: [hs_chem_mole_001]
 source_refs: [source_hs_chem_outline#chunk_2]
 difficulty: 3
+grade: 高二
 updated_at: 2026-11-17
 owner: demo_student
 ---

@@ -3,10 +3,11 @@ id: hs_phy_energy_001
 title: 功、能与能量守恒
 type: note
 domain: physics
-tags: [高中物理, 动能定理, 机械能守恒, 功能关系]
+tags: [高中物理, 动能定理, 机械能守恒, 功能关系, 高一]
 links: [hs_phy_newton_001, hs_phy_em_001]
 source_refs: [source_hs_phy_outline#chunk_2]
 difficulty: 3
+grade: 高一
 updated_at: 2026-11-17
 owner: demo_student
 ---

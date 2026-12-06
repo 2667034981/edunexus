@@ -3,10 +3,11 @@ id: hs_cn_essay_001
 title: 议论文写作结构与论证方法
 type: note
 domain: chinese
-tags: [高中语文, 议论文, 写作, 论证]
+tags: [高中语文, 议论文, 写作, 论证, 高三]
 links: []
 source_refs: [source_hs_cn_outline#chunk_1]
 difficulty: 2
+grade: 高三
 updated_at: 2026-11-17
 owner: demo_student
 ---

@@ -3,10 +3,11 @@ id: hs_chem_mole_001
 title: 物质的量与化学计算
 type: note
 domain: chemistry
-tags: [高中化学, 物质的量, 摩尔, 浓度]
+tags: [高中化学, 物质的量, 摩尔, 浓度, 高一]
 links: [hs_chem_equilibrium_001]
 source_refs: [source_hs_chem_outline#chunk_1]
 difficulty: 2
+grade: 高一
 updated_at: 2026-11-17
 owner: demo_student
 ---

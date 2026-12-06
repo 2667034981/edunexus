@@ -3,10 +3,11 @@ id: hs_phy_newton_001
 title: 牛顿运动定律与受力分析
 type: note
 domain: physics
-tags: [高中物理, 牛顿定律, 受力分析, 连接体]
+tags: [高中物理, 牛顿定律, 受力分析, 连接体, 高一]
 links: [hs_phy_energy_001]
 source_refs: [source_hs_phy_outline#chunk_1]
 difficulty: 2
+grade: 高一
 updated_at: 2026-11-17
 owner: demo_student
 ---

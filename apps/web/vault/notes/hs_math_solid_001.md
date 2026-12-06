@@ -3,10 +3,11 @@ id: hs_math_solid_001
 title: 立体几何与空间向量
 type: note
 domain: math
-tags: [高中数学, 立体几何, 空间向量, 二面角]
+tags: [高中数学, 立体几何, 空间向量, 二面角, 高二]
 links: [hs_math_trig_001]
 source_refs: [source_hs_math_outline#chunk_5]
 difficulty: 3
+grade: 高二
 updated_at: 2026-11-17
 owner: demo_student
 ---
